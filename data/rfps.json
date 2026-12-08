@@ -1,6 +1,18 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "rfps": [
+    {
+      "id": "afa84bda0420c14d",
+      "type": "perplexity",
+      "title": "U.S. Marine Corps \u2014 Tenant Satisfaction Survey Support Services",
+      "issuer": "** U",
+      "posted": "",
+      "deadline": "",
+      "url": "https://sam.gov/opp/a7fd0db401d842748de7db67a098105b/view",
+      "source_domain": "https://sam.gov/opp/a7fd0db401d842748de7db67a098105b/view",
+      "description": "U.S. Marine Corps \u2014 Tenant Satisfaction Survey Support Services - Issuing organization: U.S. Marine Corps - RFP title: USMC Tenant Satisfaction Survey (TSS) Support Services - What is being sought: Marketing-research and public-opinion-polling support for the Marine Corps tenant satisfaction survey program. - Deadline: Not available in the indexed result. - Estimated value: Not stated. - Direct URL: https://sam.gov/opp/a7fd0db401d842748de7db67a09",
+      "first_seen": "2026-12-08"
+    },
     {
       "id": "e2bc9e19c3935c99",
       "type": "perplexity",
@@ -160,13 +172,13 @@
     {
       "id": "8dabc7c12e28319d",
       "type": "perplexity",
-      "title": "Hawaii Tourism Authority: Island Destination Brand Marketing & Management Services",
+      "title": "Hawai\u02bbi Tourism Authority \u2014 Island Destination Brand Marketing and Management Services",
       "issuer": "** Hawai\u02bbi Tourism Authority, State of Hawai\u02bbi Department of",
       "posted": "",
       "deadline": "",
       "url": "https://hiepro.ehawaii.gov/resources/194189/HTA%20RFP%2027%2019%20Island%20Destination%20Brand%20Marketing%20and%20Management%20Services%20FINAL.pdf",
       "source_domain": "https://hiepro.ehawaii.gov/resources/194189/HTA%20RFP%2027%2019%20Island%20Destination%20Brand%20Marketing%20and%20Management%20Services%20FINAL.pdf",
-      "description": "Hawaii Tourism Authority: Island Destination Brand Marketing & Management Services - Issuing organization: Hawai\u02bbi Tourism Authority, State of Hawai\u02bbi Department of Business, Economic Development and Tourism - What is being sought: Comprehensive island-specific brand marketing and management services for Kaua\u02bbi, O\u02bbahu, Maui, Moloka\u02bbi, L\u0101na\u02bbi, and Hawai\u02bbi, including public relations and social media. - Posted: November 20, 2026 - Deadline: Decembe",
+      "description": "Hawai\u02bbi Tourism Authority \u2014 Island Destination Brand Marketing and Management Services - Issuing organization: Hawai\u02bbi Tourism Authority, State of Hawai\u02bbi Department of Business, Economic Development and Tourism. - What is being sought: Island-specific destination brand marketing and management services for Hawai\u02bbi\u2019s six islands, including marketing aimed at high-value, mindful visitors. - Deadline: December 21, 2026, at 1:00 p.m. Hawai\u02bbi Standar",
       "first_seen": "2026-12-05"
     },
     {
@@ -202,7 +214,7 @@
       "deadline": "",
       "url": "https://gis4.ofallon.mo.us/bids/Projects_DropIn/26-052/Specs.pdf",
       "source_domain": "https://gis4.ofallon.mo.us/bids/Projects_DropIn/26-052/Specs.pdf",
-      "description": "O\u2019Fallon Convention & Visitors Bureau \u2014 Marketing Audit - Issuing organization: O\u2019Fallon Convention & Visitors Bureau, Missouri. - What is being sought: A comprehensive audit of OCVB-funded marketing, including recommendations for budgeting, campaign planning, audience targeting, vendor utilization, and analysis of 2026 event mobility data. - Deadline: October 22, 2026, at noon Central Time. The deadline has passed, so this opportunity is not cur",
+      "description": "O\u2019Fallon Convention & Visitors Bureau \u2014 Marketing Audit - Issuing organization: O\u2019Fallon Convention & Visitors Bureau, Missouri. - What is being sought: A qualified firm to conduct a comprehensive marketing audit evaluating the effectiveness, efficiency, and audience reach of OCVB-funded marketing. - Deadline: Not stated in the available result. - Estimated value: Not stated. - Source: City of O\u2019Fallon RFP 26-052.",
       "first_seen": "2026-12-04"
     },
     {
@@ -384,18 +396,6 @@
       "source_domain": "https://www.sanjoseca.gov/home/showpublisheddocument/136419/639311927111392197",
       "description": "City of San Jos\u00e9 \u2014 Design, Outreach, Media and Public Relations Services - Issuing organization: City of San Jos\u00e9, California, Office of Cultural Affairs - What is being sought: Public engagement, design deployment, media, and public relations services for the WeCreate408 and Make Music San Jos\u00e9 programs - Deadline: December 16, 2026, at 11:59 p.m. PT - Estimated value: Not stated in the available posting - Direct RFP posting: [City of San Jos\u00e9 R",
       "first_seen": "2026-12-01"
-    },
-    {
-      "id": "41ae521361f51d48",
-      "type": "perplexity",
-      "title": "Tunica County Tourism Commission \u2014 Destination Marketing Campaign",
-      "issuer": "** Tunica County Tourism Commission, doing business as the T",
-      "posted": "2026-11-11",
-      "deadline": "",
-      "url": "https://tunicatravel.com/wp-content/uploads/2026/11/Tunica-RFP-11.11.26.pdf",
-      "source_domain": "https://tunicatravel.com/wp-content/uploads/2026/11/Tunica-RFP-11.11.26.pdf",
-      "description": "Tunica County Tourism Commission \u2014 Destination Marketing Campaign - Issuing organization: Tunica County Tourism Commission, doing business as the Tunica Convention & Visitors Bureau, Mississippi. - What is being sought: An outside agency to develop a comprehensive advertising and marketing campaign promoting Tunica, including its casino partners and broader tourism amenities. - Deadline: Not stated in the available result. - Estimated value: $280",
-      "first_seen": "2026-11-29"
     },
     {
       "id": "de9fb92a3b64e32b",
@@ -580,25 +580,25 @@
     {
       "id": "933fa3567d022a5a",
       "type": "perplexity",
-      "title": "Tunica Convention and Visitors Bureau \u2014 Destination Marketing Campaign",
-      "issuer": "** Tunica Convention and Visitors Bureau, Mississippi",
-      "posted": "2026-11-11",
+      "title": "Tunica County Tourism Commission \u2014 Destination Marketing Campaign",
+      "issuer": "** Tunica County Tourism Commission, doing business as the T",
+      "posted": "",
       "deadline": "",
       "url": "https://tunicatravel.com/rfp26/",
       "source_domain": "https://tunicatravel.com/rfp26/",
-      "description": "Tunica Convention and Visitors Bureau \u2014 Destination Marketing Campaign - Issuing organization: Tunica Convention and Visitors Bureau, Mississippi. - Sector: Casino/gaming tourism and destination marketing. - What is being reviewed: An outside agency for a comprehensive advertising and marketing campaign, including communications/media strategy, agency management, creative development, and reporting. - Timeline: The RFP was issued November 11, 202",
+      "description": "Tunica County Tourism Commission \u2014 Destination Marketing Campaign - Issuing organization: Tunica County Tourism Commission, doing business as the Tunica Convention & Visitors Bureau, Mississippi. - What is being sought: An outside advertising agency to develop and execute a comprehensive destination advertising and marketing campaign targeting gamblers and tourists. Tunica\u2019s tourism offering includes casinos, golf, museums, entertainment, spas, a",
       "first_seen": "2026-11-24"
     },
     {
       "id": "211b9c83a0e5cb4a",
       "type": "perplexity",
-      "title": "No qualifying opportunities can be verified from the available search results. The only result returned was a BidNet PDF",
+      "title": "No qualifying opportunities can be verified from the available search results. The only result returned was a BidNet NAI",
       "issuer": "See source",
       "posted": "",
       "deadline": "",
       "url": "https://communications.bidnet.com/hubfs/BND%20Vendor%20Guides/NAICS%20Codes%20for%20SANDAG%20Grant%20Programs.pdf",
       "source_domain": "https://communications.bidnet.com/hubfs/BND%20Vendor%20Guides/NAICS%20Codes%20for%20SANDAG%20Grant%20Programs.pdf",
-      "description": "No qualifying opportunities can be verified from the available search results. The only result returned was a BidNet PDF about NAICS codes for SANDAG grant programs\u2014not an active 2026 advertising, marketing, or creative-services RFP\u2014and it does not provide a solicitation deadline, estimated value, or direct RFP posting. Because active status, US issuer, 2026 posting date, and procurement details could not be confirmed, no opportunities are includ",
+      "description": "No qualifying opportunities can be verified from the available search results. The only result returned was a BidNet NAICS-code PDF for SANDAG grant programs\u2014not an active 2026 advertising, marketing, or creative-services RFP\u2014and it does not provide a solicitation deadline, estimated value, or RFP posting for the requested work. Consequently, no opportunities are included rather than risking inclusion of an expired, non-US, non-marketing, or othe",
       "first_seen": "2026-11-24"
     },
     {
@@ -628,13 +628,13 @@
     {
       "id": "f27d7d671baab346",
       "type": "perplexity",
-      "title": "Economic Development Partnership of North Carolina \u2014 Crystal Coast Advertising Services",
+      "title": "Economic Development Partnership of North Carolina \u2014 Crystal Coast Destination Advertising Services",
       "issuer": "** Economic Development Partnership of North Carolina",
       "posted": "",
-      "deadline": "2026-12-11",
+      "deadline": "",
       "url": "https://edpnc.com/wp-content/uploads/2026/11/Economic-Development-Partnership-of-North-Carolina-RFP-for-Advertising-Services-2026.pdf",
       "source_domain": "https://edpnc.com/wp-content/uploads/2026/11/Economic-Development-Partnership-of-North-Carolina-RFP-for-Advertising-Services-2026.pdf",
-      "description": "Economic Development Partnership of North Carolina \u2014 Crystal Coast Advertising Services - Issuing organization: Economic Development Partnership of North Carolina. - Sector: Destination advertising and tourism. - What is being reviewed: Strategic media and creative recommendations, annual advertising planning, media research and placement, and optional creative-development and execution services. - Timeline: Proposals due December 11, 2026, at 5:",
+      "description": "Economic Development Partnership of North Carolina \u2014 Crystal Coast Destination Advertising Services - Issuing organization: Economic Development Partnership of North Carolina. - What is being sought: Advertising services for The Crystal Coast of North Carolina. The solicitation concerns destination advertising and expressly distinguishes the work from statewide Visit North Carolina tourism marketing. - Deadline: December 11, 2026, at 5:00 p.m. Ea",
       "first_seen": "2026-11-24"
     },
     {
@@ -652,13 +652,13 @@
     {
       "id": "26dffb6911d21534",
       "type": "perplexity",
-      "title": "Westchester County \u2014 Branding, Media Planning, Buying, and Marketing Services",
+      "title": "Westchester County Parks \u2014 Branding, Media Planning, Media Buying, and Marketing Services",
       "issuer": "** Westchester County Department of Parks, Recreation and Co",
       "posted": "2026-11-19",
       "deadline": "",
       "url": "https://www.westchestergov.com/rfp/downloadFile?parameter1=43014_RFP_Branding_Media_Planning_Buying_and_Marketing_Services_Final_2026.11.19.12.57.43.pdf",
       "source_domain": "https://www.westchestergov.com/rfp/downloadFile?parameter1=43014_RFP_Branding_Media_Planning_Buying_and_Marketing_Services_Final_2026.11.19.12.57.43.pdf",
-      "description": "Westchester County \u2014 Branding, Media Planning, Buying, and Marketing Services - Issuing organization: Westchester County Department of Parks, Recreation and Conservation, New York. - What is being sought: Comprehensive branding, media planning, media buying, strategic marketing, and related services for Westchester County Parks, Westchester County Golf, the Westchester County Center, and Playland. - Deadline: Not stated in the available search re",
+      "description": "Westchester County Parks \u2014 Branding, Media Planning, Media Buying, and Marketing Services - Issuing organization: Westchester County Department of Parks, Recreation and Conservation, New York. - What is being sought: A qualified advertising or marketing agency to provide branding, strategic marketing, media planning, media buying, and related services for Westchester County Parks, Westchester County Golf, the Westchester County Center, and Playla",
       "first_seen": "2026-11-22"
     },
     {
@@ -845,12 +845,12 @@
       "id": "9276588916cec924",
       "type": "perplexity",
       "title": "Kingsland Convention & Visitors Bureau Authority \u2014 Destination Media and Marketing Strategy",
-      "issuer": "** Kingsland Convention & Visitors Bureau Authority, Kingsla",
+      "issuer": "** Kingsland Convention & Visitors Bureau Authority, Georgia",
       "posted": "",
       "deadline": "",
       "url": "https://www.kingslandgeorgia.com/bids.aspx?bidID=422",
       "source_domain": "https://www.kingslandgeorgia.com/bids.aspx?bidID=422",
-      "description": "Kingsland Convention & Visitors Bureau Authority \u2014 Destination Media and Marketing Strategy - Issuing organization: Kingsland Convention & Visitors Bureau Authority, Kingsland, Georgia. - What is being sought: A marketing, public relations, media strategy, and destination-marketing firm to develop and support a three-year media marketing strategy, including annual work plans, destination storytelling, media recommendations, performance indicators",
+      "description": "Kingsland Convention & Visitors Bureau Authority \u2014 Destination Media and Marketing Strategy - Issuing organization: Kingsland Convention & Visitors Bureau Authority, Georgia. - What is being sought: A marketing, public relations, media strategy, or destination marketing firm to create and support a three-year media marketing strategy for Kingsland and surrounding Camden County. The scope includes destination awareness, visitor attraction, overnig",
       "first_seen": "2026-11-21"
     },
     {
@@ -2340,78 +2340,6 @@
       "source_domain": "https://www.cleat.ai/government/contracts/hispanic-media-strategy-and-placement-c7op",
       "description": "California State Lottery Commission \u2014 Hispanic Media Strategy and Placement - Issuing organization: The opportunity supports prime contractors working on California State Lottery Commission projects. - What is being sought: Hispanic-focused media planning, advertising strategy, media buying, partner management, and placement across available channels. - Deadline: November 23, 2026. - Estimated value: Not stated in the available source. - Note: Th",
       "first_seen": "2026-10-24"
-    },
-    {
-      "id": "72e88bed4edc0a00",
-      "type": "perplexity",
-      "title": "North Carolina Department of Transportation \u2014 Marketing, Advertising, and Public Relations Services",
-      "issuer": "of Transportation \u2014 Marketing, Advertising, and Public Relat",
-      "posted": "",
-      "deadline": "",
-      "url": "https://starbridge.ai/rfp/request-for-proposal-54-ss-3260077-marketing-advertising",
-      "source_domain": "https://starbridge.ai/rfp/request-for-proposal-54-ss-3260077-marketing-advertising",
-      "description": "North Carolina Department of Transportation \u2014 Marketing, Advertising, and Public Relations Services - Issuing organization: North Carolina Department of Transportation. - What is being sought: Full-service marketing, communications, advertising, outreach, and education-program support. - Deadline: October 27, 2026. - Estimated value: Not stated in the available notice. - Source: (https://starbridge.ai/rfp/request-for-proposal-54-ss-3260077-market",
-      "first_seen": "2026-10-23"
-    },
-    {
-      "id": "3564e6ef6d7b7c94",
-      "type": "perplexity",
-      "title": "Media Buying Services \u2014 New York",
-      "issuer": "** New York government agency; the available listing does no",
-      "posted": "",
-      "deadline": "",
-      "url": "https://www.louisacounty.gov/bids.aspx?bidID=307&PRINT=YES",
-      "source_domain": "https://www.louisacounty.gov/bids.aspx?bidID=307&PRINT=YES",
-      "description": "Media Buying Services \u2014 New York - Issuing organization: New York government agency; the available listing does not identify the agency name. - What is being sought: Tourism media-buying services, including annual paid-media strategy, campaign planning, consumer research, audience development, and media placements. The scope excludes meeting-planner, convention-organizer, and group-sales marketing. - Deadline: December 10, 2026. - Estimated value",
-      "first_seen": "2026-10-23"
-    },
-    {
-      "id": "7facd68d69b6b6ab",
-      "type": "perplexity",
-      "title": "Louisa County, Virginia \u2014 Out-of-Home Media Placement Specialist",
-      "issuer": "** Louisa County, Virginia, for tourism projects",
-      "posted": "",
-      "deadline": "",
-      "url": "https://www.cleat.ai/government/contracts/out-of-home-ooh-media-placement-specialist-mxgf",
-      "source_domain": "https://www.cleat.ai/government/contracts/out-of-home-ooh-media-placement-specialist-mxgf",
-      "description": "Louisa County, Virginia \u2014 Out-of-Home Media Placement Specialist - Issuing organization: Louisa County, Virginia, for tourism projects. - What is being sought: Procurement and placement of out-of-home advertising\u2014including billboards, transit, and street furniture\u2014in feeder markets to promote tourism. - Deadline: November 4, 2026, at 8:30 p.m. UTC. - Estimated value: Not stated in the available notice. - Source: CLEATUS opportunity notice - Direc",
-      "first_seen": "2026-10-23"
-    },
-    {
-      "id": "46bef4ef73ae7055",
-      "type": "perplexity",
-      "title": "La Plata County \u2014 Tourism Marketing Services",
-      "issuer": "** La Plata County, Colorado",
-      "posted": "2026-10-19",
-      "deadline": "",
-      "url": "https://starbridge.ai/rfp/26-042-1210-tourism-marketing-services",
-      "source_domain": "https://starbridge.ai/rfp/26-042-1210-tourism-marketing-services",
-      "description": "La Plata County \u2014 Tourism Marketing Services - Issuing organization: La Plata County, Colorado. - What is being sought: Comprehensive tourism marketing services for the county. - Deadline: November 19, 2026. - Estimated value: Not stated in the available listing. - Status: Open when listed, with the solicitation released October 19, 2026. - Source: Starbridge RFP summary.",
-      "first_seen": "2026-10-23"
-    },
-    {
-      "id": "fc5c5fb3d053456d",
-      "type": "perplexity",
-      "title": "Kentucky Tourism, Arts, and Heritage Cabinet \u2014 Digital and Social Media Management",
-      "issuer": "** Commonwealth of Kentucky, Tourism, Arts, and Heritage Cab",
-      "posted": "",
-      "deadline": "",
-      "url": "https://www.cleat.ai/government/contracts/digital-and-social-media-management-1f9k",
-      "source_domain": "https://www.cleat.ai/government/contracts/digital-and-social-media-management-1f9k",
-      "description": "Kentucky Tourism, Arts, and Heritage Cabinet \u2014 Digital and Social Media Management - Issuing organization: Commonwealth of Kentucky, Tourism, Arts, and Heritage Cabinet. - What is being sought: Comprehensive marketing and advertising services, including digital and social media management. - Deadline: October 9, 2026. - Estimated value: Not stated in the available notice. - Source: (https://www.cleat.ai/government/contracts/digital-and-social-med",
-      "first_seen": "2026-10-23"
-    },
-    {
-      "id": "90906c8f3d866c71",
-      "type": "perplexity",
-      "title": "City of Ellensburg, Washington \u2014 Tourism Marketing, Advertising, and Visitor Information Center Operations",
-      "issuer": "** City of Ellensburg, Washington",
-      "posted": "",
-      "deadline": "",
-      "url": "https://starbridge.ai/rfp/tourism-marketing-advertising-and-visitor-information",
-      "source_domain": "https://starbridge.ai/rfp/tourism-marketing-advertising-and-visitor-information",
-      "description": "City of Ellensburg, Washington \u2014 Tourism Marketing, Advertising, and Visitor Information Center Operations - Issuing organization: City of Ellensburg, Washington - What is being sought: Tourism marketing and advertising services, together with visitor information center operations. - Deadline: November 2, 2026. - Estimated value: Not stated in the available source. - Status: Open. - Direct source: Starbridge solicitation page",
-      "first_seen": "2026-10-23"
     }
   ]
 }
