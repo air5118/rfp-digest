@@ -772,13 +772,13 @@
     {
       "id": "211b9c83a0e5cb4a",
       "type": "perplexity",
-      "title": "No qualifying opportunities can be verified from the available search results. The only result was a BidNet-hosted NAICS",
+      "title": "No qualifying opportunities can be verified from the available search results.",
       "issuer": "See source",
       "posted": "",
       "deadline": "",
       "url": "https://communications.bidnet.com/hubfs/BND%20Vendor%20Guides/NAICS%20Codes%20for%20SANDAG%20Grant%20Programs.pdf",
       "source_domain": "https://communications.bidnet.com/hubfs/BND%20Vendor%20Guides/NAICS%20Codes%20for%20SANDAG%20Grant%20Programs.pdf",
-      "description": "No qualifying opportunities can be verified from the available search results. The only result was a BidNet-hosted NAICS reference PDF\u2014not an active 2026 advertising, marketing, or creative-services RFP\u2014and it does not provide a solicitation deadline, estimated value, or RFP posting for this request. Therefore, no opportunities are included rather than risking inclusion of expired, non-U.S., non-governmental, or otherwise unverified solicitations",
+      "description": "No qualifying opportunities can be verified from the available search results. The sole result is a BidNet PDF about NAICS codes for SANDAG grant programs, not an active 2026 advertising, marketing, or creative-services RFP. It also does not provide a current solicitation deadline, estimated value, or direct RFP posting for the requested services.",
       "first_seen": "2026-11-24"
     },
     {
@@ -830,18 +830,6 @@
       "first_seen": "2026-11-24"
     },
     {
-      "id": "26dffb6911d21534",
-      "type": "perplexity",
-      "title": "Westchester County Parks \u2014 Branding, Media Planning, Buying, and Marketing Services",
-      "issuer": "** Westchester County Department of Parks, Recreation and Co",
-      "posted": "",
-      "deadline": "",
-      "url": "https://www.westchestergov.com/rfp/downloadFile?parameter1=43014_RFP_Branding_Media_Planning_Buying_and_Marketing_Services_Final_2026.11.19.12.57.43.pdf",
-      "source_domain": "https://www.westchestergov.com/rfp/downloadFile?parameter1=43014_RFP_Branding_Media_Planning_Buying_and_Marketing_Services_Final_2026.11.19.12.57.43.pdf",
-      "description": "Westchester County Parks \u2014 Branding, Media Planning, Buying, and Marketing Services - Issuing organization: Westchester County Department of Parks, Recreation and Conservation, New York - What is being reviewed: Branding, strategic marketing, media planning and buying, tagline and creative-platform development, and management of digital, streaming, out-of-home, broadcast, and print campaigns. - Timeline: Proposals are due January 7, 2027; the RFP",
-      "first_seen": "2026-11-22"
-    },
-    {
       "id": "bc4953177c46316f",
       "type": "perplexity",
       "title": "Virginia Organization \u2014 Integrated Marketing and Communications Services",
@@ -887,18 +875,6 @@
       "url": "http://multicultclassics.blogspot.com/2026/11/17665-on-impending-pizza-hut-us-media.html",
       "source_domain": "http://multicultclassics.blogspot.com/2026/11/17665-on-impending-pizza-hut-us-media.html",
       "description": "Pizza Hut \u2014 U.S. media agency review - Issuing organization: Pizza Hut, a U.S. restaurant brand - What is being reviewed: U.S. media agency account; the process reportedly began with an RFI and invited agencies including Horizon Media, PMG, and Brainlabs. - Timeline: Reported as preparing to begin the review in November 2026; no confirmed proposal deadline was provided. - Estimated budget: Not disclosed. - Status: Potentially active, but not suff",
-      "first_seen": "2026-11-22"
-    },
-    {
-      "id": "3e79f425f0c909f8",
-      "type": "perplexity",
-      "title": "No active opportunities confirmed",
-      "issuer": "review with a verifiable deadline was identified",
-      "posted": "",
-      "deadline": "",
-      "url": "https://adage.com/events-awards/year-in-review/2026/aa-2026-agency-review-trends/",
-      "source_domain": "https://adage.com/events-awards/year-in-review/2026/aa-2026-agency-review-trends/",
-      "description": "No active opportunities confirmed - Casino/gaming: No active US casino or gaming agency review with a verifiable deadline was identified. - Consumer packaged goods: No active US CPG review with a verifiable deadline was identified. - Food and beverage: No active US food or beverage review with a verifiable deadline was identified. - Retail: No active US retail review with a verifiable deadline was identified. - Financial services: No active US fi",
       "first_seen": "2026-11-22"
     },
     {
@@ -950,6 +926,18 @@
       "first_seen": "2026-11-22"
     },
     {
+      "id": "26dffb6911d21534",
+      "type": "perplexity",
+      "title": "County of Westchester Department of Parks, Recreation and Conservation \u2014 Branding, Media Planning, Buying, and Marketing Services",
+      "issuer": "of Parks, Recreation and Conservation \u2014 Branding, Media Plan",
+      "posted": "",
+      "deadline": "",
+      "url": "https://www.westchestergov.com/rfp/downloadFile?parameter1=43014_RFP_Branding_Media_Planning_Buying_and_Marketing_Services_Final_2026.11.19.12.57.43.pdf",
+      "source_domain": "https://www.westchestergov.com/rfp/downloadFile?parameter1=43014_RFP_Branding_Media_Planning_Buying_and_Marketing_Services_Final_2026.11.19.12.57.43.pdf",
+      "description": "County of Westchester Department of Parks, Recreation and Conservation \u2014 Branding, Media Planning, Buying, and Marketing Services - Issuing organization: County of Westchester Department of Parks, Recreation and Conservation, New York. - What is being sought: Qualified advertising and marketing agencies to provide branding, media planning, media buying, strategic marketing support, and related services for Westchester County Parks, Westchester Co",
+      "first_seen": "2026-11-22"
+    },
+    {
       "id": "111033a733df3f29",
       "type": "perplexity",
       "title": "Colorado Tourism Agency \u2014 Tourism Marketing Services",
@@ -983,6 +971,18 @@
       "url": "https://sam.gov/opp/77c9bc0842ce4f759e7d082270de4a40/view",
       "source_domain": "https://sam.gov/opp/77c9bc0842ce4f759e7d082270de4a40/view",
       "description": "Arkansas Army National Guard \u2014 Recruitment and Retention Marketing - Issuing organization: Arkansas Army National Guard, North Little Rock, Arkansas - What is being sought: Marketing support services under a 12-month base period, including recruitment and retention marketing. - Deadline: July 6, 2026, at 12:00 p.m. EDT. - Estimated value: Not stated in the available posting. - Direct solicitation posting: [SAM.gov solicitation](https://sam.gov/op",
+      "first_seen": "2026-11-22"
+    },
+    {
+      "id": "3e79f425f0c909f8",
+      "type": "perplexity",
+      "title": "2026 year-in-review articles, agency rankings, or general guidance",
+      "issuer": "rankings, or general guidance**, not active and open US adve",
+      "posted": "",
+      "deadline": "",
+      "url": "https://adage.com/events-awards/year-in-review/2026/aa-2026-agency-review-trends/",
+      "source_domain": "https://adage.com/events-awards/year-in-review/2026/aa-2026-agency-review-trends/",
+      "description": "No qualifying opportunities can be verified from the available results. The returned sources are primarily 2026 year-in-review articles, agency rankings, or general guidance, not active and open US advertising or marketing RFPs. They do not provide a currently valid deadline for an agency review, and several describe reviews that have already concluded. Examples that do not qualify as active opportunities: - Coca-Cola \u2014 North America media review",
       "first_seen": "2026-11-22"
     },
     {
