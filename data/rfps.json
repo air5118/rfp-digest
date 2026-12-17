@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "rfps": [
     {
       "id": "11ccb78d024616bf",
@@ -35,18 +35,6 @@
       "url": "https://static1.squarespace.com/static/63616fc78d2bf751565a0f6d/t/6af75aab601eb04769dcf5d6/1794595499375/Tunica+RFP+11.11.26.pdf",
       "source_domain": "https://static1.squarespace.com/static/63616fc78d2bf751565a0f6d/t/6af75aab601eb04769dcf5d6/1794595499375/Tunica+RFP+11.11.26.pdf",
       "description": "Tunica Convention & Visitors Bureau \u2014 Mississippi The bureau sought an outside agency to develop a comprehensive advertising and marketing campaign aimed at gamblers and tourists, with a stated budget of $280,000. The RFP was issued November 11, 2026, and the listed deadline was December 14, 2026\u2014so it is not an active opportunity now.",
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "8d1693bbb3c09b43",
-      "type": "perplexity",
-      "title": "Tennessee \u2014 Digital Advertising",
-      "issuer": "or provide enough detail to establish the scope of work",
-      "posted": "",
-      "deadline": "",
-      "url": "https://www.bidnetdirect.com/tennessee/solicitations/open-bids/Digital-Advertising/0000444081",
-      "source_domain": "https://www.bidnetdirect.com/tennessee/solicitations/open-bids/Digital-Advertising/0000444081",
-      "description": "Tennessee \u2014 Digital Advertising A BidNet listing shows a December 23, 2026 closing date, but the result does not identify the issuing organization or provide enough detail to establish the scope of work. The issuer and estimated value were not shown.",
       "first_seen": "2026-12-16"
     },
     {
@@ -143,6 +131,18 @@
       "url": "https://www.governmentcontracts.us/government-contracts/opportunity-details/18805188704624276.htm",
       "source_domain": "https://www.governmentcontracts.us/government-contracts/opportunity-details/18805188704624276.htm",
       "description": "Great Lakes Water Authority \u2014 Marketing and Communication Services - Organization: Great Lakes Water Authority, Michigan - RFP title: Marketing and Communication Services - What it seeks: Marketing and communications services. - Deadline: May 22, 2026, at 12:00 p.m. EDT. - Estimated value: Not listed in the available information. - Apply or learn more: [Procurement listing](https://www.governmentcontracts.us/government-contracts/opportunity-detai",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "8d1693bbb3c09b43",
+      "type": "perplexity",
+      "title": "Digital Advertising",
+      "issuer": "** Tennessee state procurement portal; the specific issuing",
+      "posted": "",
+      "deadline": "",
+      "url": "https://www.bidnetdirect.com/tennessee/solicitations/open-bids/Digital-Advertising/0000444081",
+      "source_domain": "https://www.bidnetdirect.com/tennessee/solicitations/open-bids/Digital-Advertising/0000444081",
+      "description": "Digital Advertising - Issuing organization: Tennessee state procurement portal; the specific issuing agency is not identified in the available posting details. - Seeking: Digital advertising services. - Deadline: December 23, 2026, at 4:00 p.m. EST. - Estimated value: Not listed. - Posting: [BidNet solicitation](https://www.bidnetdirect.com/tennessee/solicitations/open-bids/Digital-Advertising/0000444081)",
       "first_seen": "2026-12-16"
     },
     {
@@ -616,13 +616,13 @@
     {
       "id": "17f97b6a60bc0dc1",
       "type": "perplexity",
-      "title": "Virginia Lottery Media Production Services \u2014 Commonwealth of Virginia",
-      "issuer": "** Virginia Lottery",
-      "posted": "2026-11-23",
+      "title": "Virginia Lottery \u2014 Media Production Services",
+      "issuer": "** Virginia Lottery, Commonwealth of Virginia",
+      "posted": "",
       "deadline": "",
       "url": "https://cdnprodpaasmedia-valottery-com.azureedge.net/-/media/images/vendor/2026/virginia-lottery-media-production-rfp-2026-final.pdf?rev=96d7569dde784108910b6c9b14b911f2",
       "source_domain": "https://cdnprodpaasmedia-valottery-com.azureedge.net/-/media/images/vendor/2026/virginia-lottery-media-production-rfp-2026-final.pdf?rev=96d7569dde784108910b6c9b14b911f2",
-      "description": "Virginia Lottery Media Production Services \u2014 Commonwealth of Virginia - Issuing organization: Virginia Lottery. - What is being sought: Multiple contracts for as-needed media production, including video, audio, photography, editing, animation, post-production, digital content, project management, and large multi-platform advertising campaigns. - Deadline: January 13, 2027, at 3:00 p.m. The solicitation was issued November 23, 2026. - Estimated va",
+      "description": "Virginia Lottery \u2014 Media Production Services - Issuer: Virginia Lottery, Commonwealth of Virginia. - Seeking: Qualified firms for as-needed media production, including video, audio, photography, editing, animation, post-production, digital content, and project management; projects may support advertising campaigns. - Deadline: January 13, 2027, at 3:00 p.m. - Estimated value: Not stated in the available sources. - Direct source: [Virginia Lottery",
       "first_seen": "2026-12-08"
     },
     {
@@ -2388,54 +2388,6 @@
       "source_domain": "https://juabcounty.gov/juab-county-tourism-request-for-proposals/",
       "description": "Juab County Tourism \u2014 SEO, Strategic Marketing & Digital Advertising RFP - Issuing organization: Juab County Tourism, Juab County, Utah. - What is being sought: An agency to provide SEO, strategic marketing, and digital advertising services. - Deadline: Not shown in the available result. - Estimated value: $60,000 annually. - Status: Appears to be a 2026 US opportunity; the available result does not explicitly confirm that it remains open, so ver",
       "first_seen": "2026-11-02"
-    },
-    {
-      "id": "90f3fb2de27ab34b",
-      "type": "perplexity",
-      "title": "North Carolina State Agency \u2014 Full-Service Marketing, Communications and Advertising",
-      "issuer": "\u2014 Full-Service Marketing, Communications and Advertising",
-      "posted": "",
-      "deadline": "",
-      "url": "https://evp.nc.gov/solicitations//details/?id=fa473d38-ecb1-f111-aaac-001dd803db57",
-      "source_domain": "https://evp.nc.gov/solicitations//details/?id=fa473d38-ecb1-f111-aaac-001dd803db57",
-      "description": "North Carolina State Agency \u2014 Full-Service Marketing, Communications and Advertising - Issuing organization: North Carolina state agency; the available posting identifies the solicitation as a state eVP opportunity. - What is being sought: On-call full-service marketing, communications, and advertising services, including media planning and buying, for a three-year term. - Deadline: Not stated in the available posting excerpt. - Estimated value:",
-      "first_seen": "2026-11-01"
-    },
-    {
-      "id": "88d329a20de7f8d5",
-      "type": "brand_lead",
-      "title": "In Review, September 2026: Headline highlights from Boots, Sephora, Space NK and more...",
-      "issuer": "TheIndustry.beauty",
-      "posted": "2026-09-30",
-      "deadline": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMGxNWEc0VDN2blhMVUo3c3ViUGROaGtPYk9TeTNXRmE5aDdQYzRVTTFQMWU4cEdEc1RnNmM3WHByaGRHUGpXRnlLeUhLSmVoaE9YaFBLLTJOYkVyUlFvcFRJN1g1NU9xOWsxTUhod05RcVdERGFobnJzazF2Rjk5V2d4cWVlMWdKTVBHSU5lVFNlZDBYOFYxN3dzNTZRTzkzNk1nVzBnTEFOeGJUcWc?oc=5",
-      "source_domain": "https://theindustry.beauty",
-      "description": "In Review, September 2026: Headline highlights from Boots, Sephora, Space NK and more... TheIndustry.beauty",
-      "first_seen": "2026-11-01"
-    },
-    {
-      "id": "0a95e7e984038cda",
-      "type": "perplexity",
-      "title": "Closest qualifying US advertising opportunity: San Diego Unified Port District",
-      "issuer": "** San Diego Unified Port District, California",
-      "posted": "",
-      "deadline": "",
-      "url": "https://starbridge.ai/rfp/as-needed-creative-agency-services",
-      "source_domain": "https://starbridge.ai/rfp/as-needed-creative-agency-services",
-      "description": "Closest qualifying US advertising opportunity: San Diego Unified Port District - Issuing organization: San Diego Unified Port District, California. - What is being sought: As-needed creative, marketing, branding, strategic-planning, copywriting, design, and campaign-implementation services supporting the Port\u2019s sub-brands. - Review type: Creative and integrated marketing agency services. - Deadline: November 18, 2026. - Estimated value: Not discl",
-      "first_seen": "2026-11-01"
-    },
-    {
-      "id": "3d6a24209be736e3",
-      "type": "perplexity",
-      "title": "Closest qualifying US advertising opportunity: Costa Mesa advertising and media-buying services",
-      "issuer": "** A public-sector organization in Costa Mesa, California",
-      "posted": "",
-      "deadline": "",
-      "url": "https://usesettle.com/rfp-hunter/advertising-and-media-buying-services-2362162",
-      "source_domain": "https://usesettle.com/rfp-hunter/advertising-and-media-buying-services-2362162",
-      "description": "Closest qualifying US advertising opportunity: Costa Mesa advertising and media-buying services - Issuing organization: A public-sector organization in Costa Mesa, California. - What is being sought: Integrated advertising, media buying, creative development, digital-performance marketing, research, analytics, and event-related support. - Review type: Media and advertising agency selection. - Deadline: October 27, 2026; questions were due October",
-      "first_seen": "2026-11-01"
     }
   ]
 }
