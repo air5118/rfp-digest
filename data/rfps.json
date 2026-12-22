@@ -2,6 +2,18 @@
   "generated": "2026-12-22",
   "rfps": [
     {
+      "id": "9eb17569ab675cdd",
+      "type": "brand_lead",
+      "title": "Zelle is set to name Gus its lead creative agency of record",
+      "issuer": "Ad Age",
+      "posted": "2026-12-17",
+      "deadline": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHRHcGhyUUlWVUlyREloSHYyeVpIV0RlS3NaNjJMMkJtREVkdW16MzlURm9yNzVKTC10RGctSzRURG5ZQVJaSGVNQ25FdE5jbk03NXVZYzRkd2E3RVZmaWFBSXdTWlYzdWR4VlBjWXdRUlY5MzgtSjdUeWk5OTFzZUtvNXFZUlVoZHdHNVpKUjF0NXFP?oc=5",
+      "source_domain": "https://adage.com",
+      "description": "Zelle is set to name Gus its lead creative agency of record Ad Age",
+      "first_seen": "2026-12-22"
+    },
+    {
       "id": "999345673248292a",
       "type": "perplexity",
       "title": "Virginia Lottery media production services",
@@ -26,6 +38,30 @@
       "first_seen": "2026-12-22"
     },
     {
+      "id": "644dbcc90f87c4b6",
+      "type": "perplexity",
+      "title": "New York State Department of Agriculture and Markets \u2014 Apples and Hard Cider Marketing",
+      "issuer": "of Agriculture and Markets \u2014 Apples and Hard Cider Marketing",
+      "posted": "",
+      "deadline": "",
+      "url": "https://govtribe.com/file/government-file/rfp0427-marketing-and-promotion-of-new-york-state-apples-and-hard-cider-for-the-apple-marketing-order-dot-pdf",
+      "source_domain": "https://govtribe.com/file/government-file/rfp0427-marketing-and-promotion-of-new-york-state-apples-and-hard-cider-for-the-apple-marketing-order-dot-pdf",
+      "description": "New York State Department of Agriculture and Markets \u2014 Apples and Hard Cider Marketing The department seeks contractors for consumer marketing, retail promotion, and New York hard-cider marketing. Proposals are due January 11, 2027, at 3:00 p.m. ET. Listed maximum budgets are $800,000 for consumer marketing, $1,000,000 for retail promotion, and $100,000 for hard-cider marketing.",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "id": "f0f47724a27508e8",
+      "type": "brand_lead",
+      "title": "Kellogg Seeks Agency For Big-Budget Brand Assignment",
+      "issuer": "Provoke Media",
+      "posted": "2026-12-21",
+      "deadline": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSkJZeWhpM09hRmRwb3hYOXNveXEtbkRQeVVZbTdxdUNpMnJSd2t1RFdSU2h4czRQMVB3THBqMmV4Q3djQmZQSXlwNHNNR2l0X0hQN29WVDcxb203aUU3b1ZrcTY4bWdvaUtQWURCQmJIQUdNQ0VMaDNqVHV6UXRhY3JNSG1BcENMdEo2ZzZodHRHS0tf?oc=5",
+      "source_domain": "https://www.provokemedia.com",
+      "description": "Kellogg Seeks Agency For Big-Budget Brand Assignment Provoke Media",
+      "first_seen": "2026-12-22"
+    },
+    {
       "id": "eafbb52d4c624f3a",
       "type": "perplexity",
       "title": "California Housing Finance Agency \u2014 Advertising, Marketing, and Community Outreach Services",
@@ -35,6 +71,18 @@
       "url": "https://calhfa.ca.gov/about/procurement/RFP-Advertising-Marketing-Public%20Outreach-Services.pdf",
       "source_domain": "https://calhfa.ca.gov/about/procurement/RFP-Advertising-Marketing-Public%20Outreach-Services.pdf",
       "description": "California Housing Finance Agency \u2014 Advertising, Marketing, and Community Outreach Services - What is being sought: Advertising, marketing, and community outreach services. - Deadline: January 13, 2027, at 5:00 p.m. Pacific. - Estimated value: Not listed. - Posting: [CalHFA RFP](https://calhfa.ca.gov/about/procurement/RFP-Advertising-Marketing-Public%20Outreach-Services.pdf) Note: The results also surfaced a Minnesota advertising solicitation, bu",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "id": "8d435285f697345d",
+      "type": "perplexity",
+      "title": "Baker County Tourist Development Council, Florida \u2014 Advertising and Marketing Services",
+      "issuer": "searches were identified in those results",
+      "posted": "",
+      "deadline": "",
+      "url": "https://www.highergov.com/sl/contract-opportunity/fl-advertising-marketing-services-78369039/",
+      "source_domain": "https://www.highergov.com/sl/contract-opportunity/fl-advertising-marketing-services-78369039/",
+      "description": "Baker County Tourist Development Council, Florida \u2014 Advertising and Marketing Services Baker County\u2019s Tourist Development Council seeks a tourism marketing and destination-development partner to implement the county\u2019s tourism strategic plan. Proposals are due January 14, 2027; no estimated value is provided. Scope note: These are the open 2026-issued opportunities supported by the available source results. They have deadlines in 2027; no qualifyi",
       "first_seen": "2026-12-22"
     },
     {
@@ -172,13 +220,13 @@
     {
       "id": "ea92003ec55aa10c",
       "type": "perplexity",
-      "title": "California Governor\u2019s Office of Service and Community Engagement \u2014 California Service Corps Creator Marketing Campaign",
-      "issuer": "See source",
+      "title": "California Service Corps Creator Marketing Campaign \u2014 California",
+      "issuer": "** California Governor\u2019s Office of Service and Community Eng",
       "posted": "",
       "deadline": "",
       "url": "https://govtribe.com/opportunity/state-local-contract-opportunity/rfp-secondary-cv26-106-california-service-corps-creator-marketing-campaign-0000041159",
       "source_domain": "https://govtribe.com/opportunity/state-local-contract-opportunity/rfp-secondary-cv26-106-california-service-corps-creator-marketing-campaign-0000041159",
-      "description": "California Governor\u2019s Office of Service and Community Engagement \u2014 California Service Corps Creator Marketing Campaign - Seeking: A digital-centered recruitment marketing campaign for the California Service Corps. - Deadline: January 18, 2027, at 4:00 p.m. Pacific. - Estimated value: Not stated in the available listing. - Posting: [RFP details] All listed opportunities are identified as open and were posted in 2026. The available results did not",
+      "description": "California Service Corps Creator Marketing Campaign \u2014 California - Issuing organization: California Governor\u2019s Office of Service and Community Engagement. - What is being sought: A digital-centered recruitment marketing campaign for California Service Corps. - Deadline: January 19, 2027, according to the opportunity listing. - Estimated value: Not stated in the available information. - RFP posting: [California opportunity listing](https://govtrib",
       "first_seen": "2026-12-20"
     },
     {
@@ -220,13 +268,13 @@
     {
       "id": "681f93f36ba13dc5",
       "type": "perplexity",
-      "title": "City of Winston-Salem, North Carolina \u2014 Recruitment Marketing, Video Production, and Digital Strategy Services",
+      "title": "City of Winston-Salem",
       "issuer": "See source",
       "posted": "",
       "deadline": "",
       "url": "https://www.governmentcontracts.us/government-contracts/opportunity-details/41017527159212232.htm",
       "source_domain": "https://www.governmentcontracts.us/government-contracts/opportunity-details/41017527159212232.htm",
-      "description": "City of Winston-Salem, North Carolina \u2014 Recruitment Marketing, Video Production, and Digital Strategy Services - What is sought: Recruitment marketing, video production, and digital strategy services. - Deadline: May 20, 2026. - Estimated value: Not found. - Apply or learn more: [Opportunity listing](https://www.governmentcontracts.us/government-contracts/opportunity-details/41017527159212232.htm) These are the May 2026 opportunities identified i",
+      "description": "City of Winston-Salem - RFP: Recruitment Marketing, Video Production, and Digital Strategy Services - Deadline: May 20, 2026 - Estimated value: Up to $100,000 - Apply or learn more: [GovernmentContracts opportunity listing](https://www.governmentcontracts.us/government-contracts/opportunity-details/41017527159212232.htm)",
       "first_seen": "2026-12-19"
     },
     {
@@ -314,6 +362,18 @@
       "first_seen": "2026-12-18"
     },
     {
+      "id": "f8bf8ff0a9b7dfaa",
+      "type": "perplexity",
+      "title": "FanDuel \u2014 casino/gaming",
+      "issuer": "** FanDuel, a US sports betting and gaming brand",
+      "posted": "",
+      "deadline": "",
+      "url": "https://adage.com/agencies/accounts-in-review/aa-fanduel-creative-masterbrand-sportsbook-predictions/",
+      "source_domain": "https://adage.com/agencies/accounts-in-review/aa-fanduel-creative-masterbrand-sportsbook-predictions/",
+      "description": "FanDuel \u2014 casino/gaming - Issuer: FanDuel, a US sports betting and gaming brand. - Review: Creative agency review covering its brand, sportsbook, and predictions business. - Timeline: Reported December 18, 2026; no decision date or pitch deadline is given. - Estimated budget: Not reported.",
+      "first_seen": "2026-12-18"
+    },
+    {
       "id": "833ab898b592a971",
       "type": "brand_lead",
       "title": "FanDuel launches a creative agency review for its brand, sportsbook and predictions",
@@ -323,18 +383,6 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdGtuN3VvNVloNVB5RHBWTWY4NlB5dVVJVExmU05GdUx6TXY5WVlHTTR4THNHVTZLZFZzZ0VNZWVsa1lEUDhETmo3SHJlaGhiSmpNWS1NcnRYX3lmSnhUTWwzdFV5aVFrN3pDWXpWbHNmMVpveWJ5YlN1ZFZOM0RabFpsaGl6bng5bWhOczhINkZJUmN2ZVV0T1A3bWhZS1dhMnRz?oc=5",
       "source_domain": "https://adage.com",
       "description": "FanDuel launches a creative agency review for its brand, sportsbook and predictions Ad Age",
-      "first_seen": "2026-12-18"
-    },
-    {
-      "id": "f8bf8ff0a9b7dfaa",
-      "type": "perplexity",
-      "title": "FanDuel",
-      "issuer": "** FanDuel, a US-facing sports betting and gaming brand",
-      "posted": "",
-      "deadline": "",
-      "url": "https://adage.com/agencies/accounts-in-review/aa-fanduel-creative-masterbrand-sportsbook-predictions/",
-      "source_domain": "https://adage.com/agencies/accounts-in-review/aa-fanduel-creative-masterbrand-sportsbook-predictions/",
-      "description": "FanDuel - Issuing organization: FanDuel, a US-facing sports betting and gaming brand. - What it is reviewing: Creative agency for its masterbrand, sportsbook, and predictions businesses. The review reportedly excludes FanDuel Casino. - Timeline/status: Reported as launched on December 18, 2026; the source does not give a deadline or confirm whether the review remains open. - Estimated budget: Not reported. - Source URL: https://adage.com/agencies",
       "first_seen": "2026-12-18"
     },
     {
@@ -496,13 +544,13 @@
     {
       "id": "052d08a6c53aef82",
       "type": "perplexity",
-      "title": "Metropolitan Transit Authority of Harris County (METRO), Houston, Texas \u2014 Social Media Influencer Marketing Services",
-      "issuer": "to develop, manage, and execute a strategic influencer-marke",
+      "title": "Metropolitan Transit Authority of Harris County (METRO)",
+      "issuer": "See source",
       "posted": "",
       "deadline": "",
       "url": "https://www.govcb.com/government-bids/SOCIAL-MEDIA-INFLUENCER-MARKETING-AND-23613666.htm",
       "source_domain": "https://www.govcb.com/government-bids/SOCIAL-MEDIA-INFLUENCER-MARKETING-AND-23613666.htm",
-      "description": "Metropolitan Transit Authority of Harris County (METRO), Houston, Texas \u2014 Social Media Influencer Marketing Services - RFP title: Social Media Influencer Marketing Services, solicitation Doc1919915690 - What is being sought: An agency to develop, manage, and execute a strategic influencer-marketing campaign. - Deadline: May 27, 2026, 2:00 p.m. CDT. - Estimated value: Not available in the source. - Apply or learn more: [Opportunity listing](https:",
+      "description": "Metropolitan Transit Authority of Harris County (METRO) - RFP: Social Media Influencer Marketing Services - Deadline: May 27, 2026, 2:00 p.m. CDT - Estimated value: Not listed - Apply or learn more: [GovCB opportunity listing](https://www.govcb.com/government-bids/SOCIAL-MEDIA-INFLUENCER-MARKETING-AND-23613666.htm)",
       "first_seen": "2026-12-16"
     },
     {
@@ -532,13 +580,13 @@
     {
       "id": "29f7ed89866de492",
       "type": "perplexity",
-      "title": "Great Lakes Water Authority \u2014 Marketing and Communication Services",
-      "issuer": "** Great Lakes Water Authority, Michigan",
+      "title": "Great Lakes Water Authority",
+      "issuer": "See source",
       "posted": "",
       "deadline": "",
       "url": "https://www.governmentcontracts.us/government-contracts/opportunity-details/18805188704624276.htm",
       "source_domain": "https://www.governmentcontracts.us/government-contracts/opportunity-details/18805188704624276.htm",
-      "description": "Great Lakes Water Authority \u2014 Marketing and Communication Services - Organization: Great Lakes Water Authority, Michigan - RFP title: Marketing and Communication Services - What it seeks: Marketing and communications services. - Deadline: May 22, 2026, at 12:00 p.m. EDT. - Estimated value: Not listed in the available information. - Apply or learn more: [Procurement listing](https://www.governmentcontracts.us/government-contracts/opportunity-detai",
+      "description": "Great Lakes Water Authority - RFP: Marketing and Communication Services - Deadline: May 22, 2026, 12:00 p.m. EDT - Estimated value: Not listed - Apply or learn more: [GovernmentContracts opportunity listing](https://www.governmentcontracts.us/government-contracts/opportunity-details/18805188704624276.htm)",
       "first_seen": "2026-12-16"
     },
     {
@@ -640,13 +688,13 @@
     {
       "id": "4146bfc974a72aea",
       "type": "perplexity",
-      "title": "Alabama Department of Conservation and Natural Resources \u2014 Marketing, Communications, Media Outreach, Event Management, and Related Services",
-      "issuer": "of Conservation and Natural Resources \u2014 Marketing, Communica",
+      "title": "Alabama Department of Conservation and Natural Resources",
+      "issuer": "of Conservation and Natural Resources",
       "posted": "",
       "deadline": "",
       "url": "https://www.governmentcontracts.us/government-contracts/opportunity-details/40891756462216854.htm",
       "source_domain": "https://www.governmentcontracts.us/government-contracts/opportunity-details/40891756462216854.htm",
-      "description": "Alabama Department of Conservation and Natural Resources \u2014 Marketing, Communications, Media Outreach, Event Management, and Related Services - What is being sought: Marketing, communications, media outreach, event management, and related services. - Deadline: May 28, 2026, at 2:00 p.m. Central Time; expired. - Estimated value: Not found. - Apply or learn more: [Opportunity listing](https://www.governmentcontracts.us/government-contracts/opportuni",
+      "description": "Alabama Department of Conservation and Natural Resources - RFP: Marketing, Communications, Media Outreach, Event Management, and Related Services - Deadline: May 28, 2026, 2:00 p.m. CST - Estimated value: Not listed - Apply or learn more: [GovernmentContracts opportunity listing](https://www.governmentcontracts.us/government-contracts/opportunity-details/40891756462216854.htm)",
       "first_seen": "2026-12-16"
     },
     {
@@ -698,18 +746,6 @@
       "first_seen": "2026-12-15"
     },
     {
-      "id": "564937e54ced01fd",
-      "type": "perplexity",
-      "title": "Hims & Hers \u2014 Healthcare",
-      "issuer": "in 2026",
-      "posted": "",
-      "deadline": "",
-      "url": "https://adage.com/events-awards/year-in-review/2026/aa-agency-reviews-healthcare-media/",
-      "source_domain": "https://adage.com/events-awards/year-in-review/2026/aa-agency-reviews-healthcare-media/",
-      "description": "Hims & Hers \u2014 Healthcare Reviewed its media agency in 2026. The review\u2019s timeline, current open status, and estimated budget are not stated in the available reporting.",
-      "first_seen": "2026-12-15"
-    },
-    {
       "id": "05fbcbff38556109",
       "type": "perplexity",
       "title": "Eastern Oregon University \u2014 Institutional Brand and Positioning Strategy",
@@ -743,6 +779,18 @@
       "url": "https://bidscopeai.com/opportunities/523634ed-d4a7-4909-9ebc-ac1b97ce18bd",
       "source_domain": "https://bidscopeai.com/opportunities/523634ed-d4a7-4909-9ebc-ac1b97ce18bd",
       "description": "City of Taunton, Massachusetts \u2014 Marketing and Public Relations Consulting Services - Seeking: Marketing and public relations consulting for the Office of Economic Development, including strategy, promotional materials, media relations, audiovisual production, and a business-focused website. - Deadline: Not stated in the available listing. - Estimated value: Not stated in the available listing. - Posting: [Opportunity details]",
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "564937e54ced01fd",
+      "type": "perplexity",
+      "title": "Bristol Myers Squibb, CVS Health, and Gilead Sciences \u2014 healthcare",
+      "issuer": "reviews, with the source describing a broader 2026 trend of",
+      "posted": "",
+      "deadline": "",
+      "url": "https://adage.com/events-awards/year-in-review/2026/aa-agency-reviews-healthcare-media/",
+      "source_domain": "https://adage.com/events-awards/year-in-review/2026/aa-agency-reviews-healthcare-media/",
+      "description": "Bristol Myers Squibb, CVS Health, and Gilead Sciences \u2014 healthcare - Issuers: Three US healthcare and pharmaceutical companies. - Review: Agency reviews, with the source describing a broader 2026 trend of healthcare companies seeking media agencies. It does not specify each company\u2019s exact scope. - Timeline: Reported December 15, 2026; deadlines and selection dates are not given. - Estimated budget: Not reported. The sources provided do not subst",
       "first_seen": "2026-12-15"
     },
     {
@@ -878,18 +926,6 @@
       "first_seen": "2026-12-11"
     },
     {
-      "id": "50549f22176f7b47",
-      "type": "perplexity",
-      "title": "State of Maine, Department of Economic & Community Development \u2014 Integrated Marketing Agency Partner",
-      "issuer": "of Economic & Community Development \u2014 Integrated Marketing A",
-      "posted": "",
-      "deadline": "",
-      "url": "https://govtribe.com/opportunity/state-local-contract-opportunity/integrated-marketing-agency-partner-rfp19a202608138",
-      "source_domain": "https://govtribe.com/opportunity/state-local-contract-opportunity/integrated-marketing-agency-partner-rfp19a202608138",
-      "description": "State of Maine, Department of Economic & Community Development \u2014 Integrated Marketing Agency Partner - Seeking: Year-round tourism marketing, including strategy, creative production, brand management, media services, activations, and website management. - Deadline: January 21, 2027, at 4:00 p.m. local time. - Estimated value: Not stated in the available listing. - Posting: [RFP details] \u00b7 [Solicitation document]",
-      "first_seen": "2026-12-10"
-    },
-    {
       "id": "92c499f2ac36c82c",
       "type": "perplexity",
       "title": "Power Authority of New York \u2014 EVolve Dispenser Marketing Initiatives",
@@ -923,6 +959,18 @@
       "url": "https://evp.nc.gov/_entity/annotation/93992f32-e1f3-f111-84eb-001dd80db495/863ea987-6d3e-ed11-9daf-001dd805ec0b?fn=KGS1208619%20Media%20&%20Marketing%20Services.pdf",
       "source_domain": "https://evp.nc.gov/_entity/annotation/93992f32-e1f3-f111-84eb-001dd80db495/863ea987-6d3e-ed11-9daf-001dd805ec0b?fn=KGS1208619%20Media%20&%20Marketing%20Services.pdf",
       "description": "North Carolina State University \u2014 Media & Marketing Services - Issuing organization: North Carolina State University Procurement Services, for the Poole College of Management. - What is being sought: Strategic media planning, paid digital advertising, brand messaging, creative development, and campaign performance reporting. - Deadline: January 29, 2027, at 2:00 p.m. EST. - Estimated value: Not stated in the posting. - Direct RFP posting: [RFP 63",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "50549f22176f7b47",
+      "type": "perplexity",
+      "title": "Maine Office of Tourism \u2014 Integrated Marketing Agency Partner",
+      "issuer": "Partner",
+      "posted": "",
+      "deadline": "",
+      "url": "https://govtribe.com/opportunity/state-local-contract-opportunity/integrated-marketing-agency-partner-rfp19a202608138",
+      "source_domain": "https://govtribe.com/opportunity/state-local-contract-opportunity/integrated-marketing-agency-partner-rfp19a202608138",
+      "description": "Maine Office of Tourism \u2014 Integrated Marketing Agency Partner The Maine Department of Economic & Community Development, through the Maine Office of Tourism, is seeking an integrated marketing agency to deliver statewide, year-round tourism marketing. Proposals are due January 21, 2027, at 4:00 p.m.; the source does not state an estimated value.",
       "first_seen": "2026-12-10"
     },
     {
