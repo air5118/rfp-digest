@@ -1,16 +1,28 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "rfps": [
+    {
+      "id": "d7a46013318fdc64",
+      "type": "perplexity",
+      "title": "City of Fairfield, California \u2014 FAST transit advertising management services",
+      "issuer": "See source",
+      "posted": "",
+      "deadline": "",
+      "url": "https://rfpunited.com/news/country/us/month-2026-04",
+      "source_domain": "https://rfpunited.com/news/country/us/month-2026-04",
+      "description": "City of Fairfield, California \u2014 FAST transit advertising management services - What it sought: Advertising management services for the FAST transit system. - Deadline: May 15, 2026. - Estimated value: Not stated in the available result. - Status: The deadline has passed. - Apply or learn more: [Bid listing](https://rfpunited.com/news/country/us/month-2026-04)",
+      "first_seen": "2026-12-27"
+    },
     {
       "id": "0526de8de7f3bdd6",
       "type": "perplexity",
-      "title": "New York State apples and hard cider marketing and promotion",
-      "issuer": "** New York State Department of Agriculture and Markets, for",
+      "title": "New York State Department of Agriculture and Markets \u2014 Marketing and Promotion of New York State Apples and Hard Cider",
+      "issuer": "of Agriculture and Markets \u2014 Marketing and Promotion of New",
       "posted": "",
       "deadline": "",
       "url": "https://agriculture.ny.gov/system/files/documents/2026/12/requestforproposals_rfp0427_marketingpromotionnewyorkstateapplesandhardciderfortheapplemarketingorder.pdf",
       "source_domain": "https://agriculture.ny.gov/system/files/documents/2026/12/requestforproposals_rfp0427_marketingpromotionnewyorkstateapplesandhardciderfortheapplemarketingorder.pdf",
-      "description": "New York State apples and hard cider marketing and promotion - Issuing organization: New York State Department of Agriculture and Markets, for the Apple Marketing Order. - What is being sought: Contractor(s) for marketing and advertising campaigns and retail promotions for New York State apples and hard cider. - Deadline: January 15, 2027, at 3:00 p.m. ET. - Estimated value: Approximately $1.9 million, as reported by a trade publication. - Direct",
+      "description": "New York State Department of Agriculture and Markets \u2014 Marketing and Promotion of New York State Apples and Hard Cider - Seeking: Marketing and promotion services for New York State apples and hard cider under the Apple Marketing Order. - Deadline: January 15, 2027, at 3:00 p.m. EST. - Estimated value: Not stated in the available posting. - Posting: [RFP document]",
       "first_seen": "2026-12-26"
     },
     {
@@ -352,13 +364,13 @@
     {
       "id": "eafbb52d4c624f3a",
       "type": "perplexity",
-      "title": "California Housing Finance Agency",
-      "issuer": "Seeking advertising, marketing, and community-outreach servi",
+      "title": "California Housing Finance Agency (CalHFA) \u2014 Advertising, Marketing, and Community Outreach Services",
+      "issuer": "(CalHFA) \u2014 Advertising, Marketing, and Community Outreach Se",
       "posted": "",
       "deadline": "",
       "url": "https://calhfa.ca.gov/about/procurement/RFP-Advertising-Marketing-Public%20Outreach-Services.pdf",
       "source_domain": "https://calhfa.ca.gov/about/procurement/RFP-Advertising-Marketing-Public%20Outreach-Services.pdf",
-      "description": "California Housing Finance Agency Seeking advertising, marketing, and community-outreach services. Proposals are due January 13, 2027, at 5:00 p.m. Pacific. Estimated value was not listed. [RFP posting] The results also surfaced other opportunities, but their submission deadlines had already passed, so they are excluded.",
+      "description": "California Housing Finance Agency (CalHFA) \u2014 Advertising, Marketing, and Community Outreach Services - Seeking: Advertising, marketing, and community-outreach services. - Deadline: January 13, 2027, at 5:00 p.m. PST. - Estimated value: Not stated in the available posting. - Posting: [CalHFA RFP] I excluded the other returned opportunities because they were expired, outside the United States, or lacked enough information to verify that they were s",
       "first_seen": "2026-12-22"
     },
     {
@@ -964,14 +976,26 @@
     {
       "id": "4146bfc974a72aea",
       "type": "perplexity",
-      "title": "Alabama Department of Conservation and Natural Resources \u2014 Marketing, Communications, Media Outreach, Event Management, and Related Services",
-      "issuer": "of Conservation and Natural Resources \u2014 Marketing, Communica",
+      "title": "Alabama Department of Conservation and Natural Resources \u2014 Marketing, communications, media outreach, event management, and related services",
+      "issuer": "of Conservation and Natural Resources \u2014 Marketing, communica",
       "posted": "",
       "deadline": "",
       "url": "https://www.governmentcontracts.us/government-contracts/opportunity-details/40891756462216854.htm",
       "source_domain": "https://www.governmentcontracts.us/government-contracts/opportunity-details/40891756462216854.htm",
-      "description": "Alabama Department of Conservation and Natural Resources \u2014 Marketing, Communications, Media Outreach, Event Management, and Related Services - Deadline: May 28, 2026. - Estimated value: Not shown in the available result. - Apply or learn more: [Solicitation listing](https://www.governmentcontracts.us/government-contracts/opportunity-details/40891756462216854.htm)",
+      "description": "Alabama Department of Conservation and Natural Resources \u2014 Marketing, communications, media outreach, event management, and related services - What it sought: Marketing and communications services, including media outreach and event management. - Deadline: May 28, 2026, at 2:00 p.m. Central. - Estimated value: Not stated in the available result. - Status: The deadline has passed. - Apply or learn more: [Bid listing](https://www.governmentcontract",
       "first_seen": "2026-12-16"
+    },
+    {
+      "id": "564937e54ced01fd",
+      "type": "perplexity",
+      "title": "open, active agency reviews in 2026",
+      "issuer": "reviews in 2026**",
+      "posted": "",
+      "deadline": "",
+      "url": "https://adage.com/events-awards/year-in-review/2026/aa-agency-reviews-healthcare-media/",
+      "source_domain": "https://adage.com/events-awards/year-in-review/2026/aa-agency-reviews-healthcare-media/",
+      "description": "The available sources don\u2019t establish which US brands have open, active agency reviews in 2026. They describe year-end reviews and changes, not opportunities that are still open, and provide no verifiable deadlines or pitch budgets. Listing those brands as currently conducting searches would risk presenting completed reviews as active. The sources do mention healthcare companies Bristol Myers Squibb, CVS Health and Gilead Sciences among brands th",
+      "first_seen": "2026-12-15"
     },
     {
       "id": "42c0bd0a44f077ca",
@@ -1019,18 +1043,6 @@
       "url": "https://proposalworkspace.com/state-opportunities/new-york-resource-family-recruitment-advertising-campaign-and-related-a54bf05b-d84b-48b9-8116-be0b6c9171ea",
       "source_domain": "https://proposalworkspace.com/state-opportunities/new-york-resource-family-recruitment-advertising-campaign-and-related-a54bf05b-d84b-48b9-8116-be0b6c9171ea",
       "description": "New York \u2014 Resource Family Recruitment Advertising Campaign - Issuer: New York state agency; the agency name is not identified in the available listing. - Seeking: An advertising campaign and related services to recruit resource families. - Deadline: December 17, 2026. - Estimated value: Not stated in the available posting. - Posting: [New York opportunity listing](https://proposalworkspace.com/state-opportunities/new-york-resource-family-recruit",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "id": "564937e54ced01fd",
-      "type": "perplexity",
-      "title": "Healthcare and pharmaceutical companies",
-      "issuer": "reviews, in a year when healthcare companies sought media pa",
-      "posted": "",
-      "deadline": "",
-      "url": "https://adage.com/events-awards/year-in-review/2026/aa-agency-reviews-healthcare-media/",
-      "source_domain": "https://adage.com/events-awards/year-in-review/2026/aa-agency-reviews-healthcare-media/",
-      "description": "Healthcare and pharmaceutical companies - Brands: Bristol Myers Squibb, CVS Health, and Gilead Sciences. - Review: Agency reviews, in a year when healthcare companies sought media partners; the available source does not specify each company\u2019s scope or whether its review is still active. - Timeline/status: Reported in a 2026 year-in-review article; no active-pitch deadlines are provided. - Estimated budget: Not reported. The available results don\u2019",
       "first_seen": "2026-12-15"
     },
     {
@@ -1216,13 +1228,13 @@
     {
       "id": "83ed167a4b76aa14",
       "type": "perplexity",
-      "title": "Osage Casino full-service advertising agency \u2014 closed",
-      "issuer": "\u2014 closed",
+      "title": "Osage Casino \u2014 Full-Service Advertising Agency",
+      "issuer": "- **Issuer:** Osage Nation Gaming Enterprise, Oklahoma",
       "posted": "",
       "deadline": "",
       "url": "https://osagecasino.com/wp-content/uploads/2026/05/RFP-FULL-SERVICE-ADVERTISING-AGENCY.pdf",
       "source_domain": "https://osagecasino.com/wp-content/uploads/2026/05/RFP-FULL-SERVICE-ADVERTISING-AGENCY.pdf",
-      "description": "Osage Casino full-service advertising agency \u2014 closed This 2026 opportunity sought a full-service advertising agency for Osage Nation Gaming Enterprise, but proposals were due June 15, 2026, so it is not included as an active opportunity.",
+      "description": "Osage Casino \u2014 Full-Service Advertising Agency - Issuer: Osage Nation Gaming Enterprise, Oklahoma. - Seeking: A strategic, full-service advertising agency for a multi-year initiative supporting the enterprise\u2019s gaming, hospitality, and entertainment brands. - Deadline: June 15, 2026, at 4:00 p.m. CT. This deadline has passed, so the RFP is not an active opportunity. I found no qualifying active, open opportunities in the available results. The ot",
       "first_seen": "2026-12-10"
     },
     {
@@ -2700,66 +2712,6 @@
       "source_domain": "https://easbid.com/bids/marketing",
       "description": "Coastal Mississippi Destination Marketing Publisher Opportunity - Issuing organization: Mississippi Development Authority / Coastal Mississippi. - What is being sought: Qualified destination-marketing publishers to support tourism promotion. - Deadline: November 19, 2026. - Estimated value: Not stated in the available source. - Source: EasBid\u2019s listing of open U.S. marketing and advertising bids.",
       "first_seen": "2026-11-12"
-    },
-    {
-      "id": "265a836d61f136e0",
-      "type": "perplexity",
-      "title": "Tourism Marketing and Promotion Services \u2014 New York",
-      "issuer": "** A New York government authority; the available listing do",
-      "posted": "",
-      "deadline": "",
-      "url": "https://websitedesignrfp.com/1195326-usa-new-york-tourism-marketing-and-promotion-services-rfp.html",
-      "source_domain": "https://websitedesignrfp.com/1195326-usa-new-york-tourism-marketing-and-promotion-services-rfp.html",
-      "description": "Tourism Marketing and Promotion Services \u2014 New York - Issuing organization: A New York government authority; the available listing does not clearly identify the agency name. - What is being sought: Tourism marketing and promotion services, including strategic direction, creative strategy, brand development, media planning, and public relations. - Deadline: December 4, 2026. - Estimated value: Not stated. - Source: Bid listing identifying the issu",
-      "first_seen": "2026-11-11"
-    },
-    {
-      "id": "067d20fc60c033fa",
-      "type": "perplexity",
-      "title": "Suffolk County, New York \u2014 Marketing and Promotion Services",
-      "issuer": "** Suffolk County, New York, United States",
-      "posted": "",
-      "deadline": "",
-      "url": "https://rfpplanet.com/mktg-2826/marketing-and-promotion-services",
-      "source_domain": "https://rfpplanet.com/mktg-2826/marketing-and-promotion-services",
-      "description": "Suffolk County, New York \u2014 Marketing and Promotion Services - Issuer: Suffolk County, New York, United States - Seeking: Marketing and promotion of Suffolk County as a business and tourist destination, including strategic direction, creative strategy, brand development, media planning, public relations, and execution of the county media plan. - Review type: Integrated marketing, creative, media, and PR search. - Deadline: December 4, 2026. - Esti",
-      "first_seen": "2026-11-11"
-    },
-    {
-      "id": "d8d80708657ce0c1",
-      "type": "perplexity",
-      "title": "Suffolk County, New York",
-      "issuer": "** Suffolk County, New York, United States",
-      "posted": "",
-      "deadline": "",
-      "url": "https://usesettle.com/rfp-hunter/brand-identity-services-r5l3",
-      "source_domain": "https://usesettle.com/rfp-hunter/brand-identity-services-r5l3",
-      "description": "Suffolk County, New York - Brand/issuer: Suffolk County, New York, United States. - Review: Marketing and promotion services, including marketing and advertising planning, creative strategy, brand development, media planning and buying, SEO, and public relations. - Timeline: Proposals due December 4, 2026; questions due November 18, 2026. - Estimated budget: The listing displays an estimated budget of \u201c$4,\u201d which appears incomplete or unreliable.",
-      "first_seen": "2026-11-11"
-    },
-    {
-      "id": "d8b5374953cbaf9b",
-      "type": "perplexity",
-      "title": "Suffolk County \u2014 Tourism Marketing and Promotion Services",
-      "issuer": "** Suffolk County, New York",
-      "posted": "",
-      "deadline": "",
-      "url": "https://www.govhub.online/bids/marketing/",
-      "source_domain": "https://www.govhub.online/bids/marketing/",
-      "description": "Suffolk County \u2014 Tourism Marketing and Promotion Services - Issuing organization: Suffolk County, New York. - What is being sought: A qualified nonprofit partner to develop and execute tourism and business-destination marketing, advertising, public relations, and visitor-engagement initiatives. - Estimated value: Not stated in the available notice. - Deadline: December 18, 2026, at 8:30 p.m. - Contract term: Two years, with two one-year renewal o",
-      "first_seen": "2026-11-11"
-    },
-    {
-      "id": "0822070fe613c1cb",
-      "type": "perplexity",
-      "title": "Oregon Tourism Commission",
-      "issuer": "** Oregon Tourism Commission, doing business as Travel Orego",
-      "posted": "",
-      "deadline": "",
-      "url": "https://usesettle.com/rfp-hunter/hispanic-marketing-advertising-agency-rwr",
-      "source_domain": "https://usesettle.com/rfp-hunter/hispanic-marketing-advertising-agency-rwr",
-      "description": "Oregon Tourism Commission - Brand/issuer: Oregon Tourism Commission, doing business as Travel Oregon, United States. - Review: Statewide strategic communications and media-relations consulting services. - Timeline: Proposals due November 25, 2026. - Estimated budget: Not stated in the available source. - Source URL: https://www.govhub.online/bids/marketing/",
-      "first_seen": "2026-11-11"
     }
   ]
 }
