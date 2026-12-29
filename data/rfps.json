@@ -1,17 +1,29 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "rfps": [
     {
-      "id": "0526de8de7f3bdd6",
+      "id": "0b5a035a899b2aa8",
+      "type": "brand_lead",
+      "title": "Pizza Hut is preparing to begin US media agency review",
+      "issuer": "Ad Age",
+      "posted": "2026-11-12",
+      "deadline": "",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BV3J5UkkydTRjTWRzcWZRRmktLTl2V3NuSlBRS1FGUnpoWU9jNm1TOTNDRGdzSDNmZlhwbzBrSkNzMGpCZkJWeW5zU0ZTNjBjZXc4RWo5ak5TWmxsM2dITHlzR050a2FNU21NMWhTakowOURvWFZXTEY3b3U?oc=5",
+      "source_domain": "https://adage.com",
+      "description": "Pizza Hut is preparing to begin US media agency review Ad Age",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "id": "21e7edf2f48dc92e",
       "type": "perplexity",
-      "title": "New York State apples and hard cider marketing",
-      "issuer": "** New York State Department of Agriculture and Markets, on",
+      "title": "Burlington, PetSmart, Wawa, and Dollar Tree",
+      "issuer": "reviews",
       "posted": "",
       "deadline": "",
-      "url": "https://agriculture.ny.gov/system/files/documents/2026/12/requestforproposals_rfp0427_marketingpromotionnewyorkstateapplesandhardciderfortheapplemarketingorder.pdf",
-      "source_domain": "https://agriculture.ny.gov/system/files/documents/2026/12/requestforproposals_rfp0427_marketingpromotionnewyorkstateapplesandhardciderfortheapplemarketingorder.pdf",
-      "description": "New York State apples and hard cider marketing - Issuer: New York State Department of Agriculture and Markets, on behalf of the Apple Marketing Order Advisory Board. - Seeking: Marketing and advertising campaigns to promote New York apples and hard cider, including consumer advertising and retail promotions. - Deadline: January 15, 2027, at 3:00 p.m. EST. - Estimated value: $1.9 million, as reported by a trade publication. - Sources: [Official RF",
-      "first_seen": "2026-12-28"
+      "url": "https://adage.com/events-awards/year-in-review/2026/aa-agency-reviews-retail/",
+      "source_domain": "https://adage.com/events-awards/year-in-review/2026/aa-agency-reviews-retail/",
+      "description": "The available sources do not establish a reliable list of currently open 2026 agency reviews. They mostly describe reviews that happened during 2026 or general agency information, rather than opportunities still accepting pitches. Since your request excludes expired opportunities, those items can\u2019t be presented as active. The sources do mention 2026 retail creative-account reviews by Burlington, PetSmart, Wawa, and Dollar Tree, but don\u2019t show tha",
+      "first_seen": "2026-12-29"
     },
     {
       "id": "6aa167696c2cf8e4",
@@ -184,25 +196,25 @@
     {
       "id": "7ad6eac1dba47801",
       "type": "perplexity",
-      "title": "Rhode Island Division of Purchases \u2014 Communications, Marketing, and Advertising Services",
+      "title": "Rhode Island Division of Purchases \u2014 Communications, Marketing and Advertising Services",
       "issuer": "See source",
       "posted": "",
       "deadline": "",
       "url": "https://govtribe.com/file/government-file/oet27007158-dec-8-26-solicitation-doc-dot-pdf",
       "source_domain": "https://govtribe.com/file/government-file/oet27007158-dec-8-26-solicitation-doc-dot-pdf",
-      "description": "Rhode Island Division of Purchases \u2014 Communications, Marketing, and Advertising Services - What is sought: A master price agreement for strategic marketing and outreach consultation, production, research, and media buying. - Deadline: The available listing says the vendor Q&A period runs through December 7, 2028; it does not establish a proposal submission deadline. - Estimated value: Not listed. - Posting: [GovTribe solicitation listing](https:/",
+      "description": "Rhode Island Division of Purchases \u2014 Communications, Marketing and Advertising Services The state is seeking vendors for strategic marketing and outreach, production, research, and media buying through an open-enrollment master price agreement. The listing says vendors can apply on an ongoing basis, with proposals reviewed quarterly; no estimated value is shown. Not included: Other results either show expired deadlines or do not establish that th",
       "first_seen": "2026-12-23"
     },
     {
       "id": "846c02f441c7bf65",
       "type": "perplexity",
-      "title": "North Carolina State University",
+      "title": "North Carolina State University \u2014 Media & Marketing Services",
       "issuer": "See source",
       "posted": "",
       "deadline": "",
       "url": "https://evp.nc.gov/_entity/annotation/93992f32-e1f3-f111-84eb-001dd80db495/863ea987-6d3e-ed11-9daf-001dd805ec0b?t=1796774400286",
       "source_domain": "https://evp.nc.gov/_entity/annotation/93992f32-e1f3-f111-84eb-001dd80db495/863ea987-6d3e-ed11-9daf-001dd805ec0b?t=1796774400286",
-      "description": "North Carolina State University Seeking media and marketing services for the Poole College of Management. Proposals are due January 29, 2027, at 2:00 p.m. Estimated value was not listed. [RFP posting]",
+      "description": "North Carolina State University \u2014 Media & Marketing Services NC State\u2019s Poole College of Management seeks media and marketing services. Proposals are due January 29, 2027, at 2:00 p.m.; no estimated value is shown.",
       "first_seen": "2026-12-23"
     },
     {
@@ -388,13 +400,13 @@
     {
       "id": "8d435285f697345d",
       "type": "perplexity",
-      "title": "Baker County tourism marketing and destination development",
-      "issuer": "** Baker County Board of County Commissioners, through the B",
-      "posted": "",
+      "title": "Baker County Tourist Development Council, Florida \u2014 Advertising and Marketing Services",
+      "issuer": "See source",
+      "posted": "2026-12-15",
       "deadline": "",
       "url": "https://www.highergov.com/sl/contract-opportunity/fl-advertising-marketing-services-78369039/",
       "source_domain": "https://www.highergov.com/sl/contract-opportunity/fl-advertising-marketing-services-78369039/",
-      "description": "Baker County tourism marketing and destination development - Issuer: Baker County Board of County Commissioners, through the Baker County Tourist Development Council, Florida. - What it seeks: A strategic tourism marketing and destination-development partner to implement the county\u2019s tourism strategic plan. - Deadline: Not available in the source excerpt. - Estimated value: Not stated. - Status: Listed as open in the available result; confirm the",
+      "description": "Baker County Tourist Development Council, Florida \u2014 Advertising and Marketing Services Baker County\u2019s Tourist Development Council seeks a tourism marketing and destination-development partner to implement the county\u2019s tourism strategic plan. The opportunity was posted December 15, 2026, and the listing marks it open; the search result did not provide a response deadline or estimated value. Direct source: https://www.highergov.com/sl/contract-oppo",
       "first_seen": "2026-12-22"
     },
     {
@@ -1270,7 +1282,7 @@
       "deadline": "",
       "url": "https://govtribe.com/opportunity/state-local-contract-opportunity/integrated-marketing-agency-partner-rfp19a202608138",
       "source_domain": "https://govtribe.com/opportunity/state-local-contract-opportunity/integrated-marketing-agency-partner-rfp19a202608138",
-      "description": "Maine Office of Tourism \u2014 Integrated Marketing Agency Partner Seeking an agency to develop and execute statewide, year-round tourism marketing programs. Deadline: January 21, 2027, at 4:00 p.m. local time. Estimated value: Not stated.",
+      "description": "Maine Office of Tourism \u2014 Integrated Marketing Agency Partner The Maine Department of Economic & Community Development, through the Maine Office of Tourism, seeks an agency to deliver statewide, year-round tourism marketing, including strategy, creative, media, activations, brand management, and website services. Proposals are due January 21, 2027, at 4:00 p.m. local time; the estimated value was not available in the source. Direct source: https:",
       "first_seen": "2026-12-10"
     },
     {
@@ -2604,42 +2616,6 @@
       "source_domain": "https://bidnator.pro/contracts/marketing",
       "description": "Douglas County Health Department \u2014 Lead Poisoning Prevention Media Campaign - Issuer: Douglas County / City of Omaha, United States - What is being sought: Media advertising campaign services for a lead-poisoning prevention program. - Review type: Media planning, advertising, and campaign execution - Deadline: November 18, 2026, at 11:00 a.m. Central Time. - Estimated value: Not stated. - Brand sector: Government healthcare/public health, rather",
       "first_seen": "2026-11-14"
-    },
-    {
-      "id": "c0c0a3467c4dfed9",
-      "type": "perplexity",
-      "title": "active US advertising or marketing RFP that was open in May 2026",
-      "issuer": "See source",
-      "posted": "",
-      "deadline": "",
-      "url": "https://sam.gov/workspace/contract/opp/43500777051d4d90ad7c7b2b8545f94b/view",
-      "source_domain": "https://sam.gov/workspace/contract/opp/43500777051d4d90ad7c7b2b8545f94b/view",
-      "description": "No qualifying opportunities can be confirmed from the available results. The search results do not identify an active US advertising or marketing RFP that was open in May 2026. The only result mentioning a May 2026 deadline is the Army\u2019s Marketplace for Acquisition of Professional Services (MAPS) opportunity, but it is a broad professional-services IDIQ rather than a clearly advertising or marketing procurement. The other advertising-related resu",
-      "first_seen": "2026-11-13"
-    },
-    {
-      "id": "cd952bfbddd03675",
-      "type": "perplexity",
-      "title": "Warren County Tourism Department \u2014 Paid Media Services",
-      "issuer": "\u2014 Paid Media Services",
-      "posted": "",
-      "deadline": "",
-      "url": "https://www.bidhits.com/bid.php?country=usa&rfp=paid+media+biddings+procurement+opportunities+suppliers+contract+opportunities+rfp+50202&idLj=Wy27fC",
-      "source_domain": "https://www.bidhits.com/bid.php?country=usa&rfp=paid+media+biddings+procurement+opportunities+suppliers+contract+opportunities+rfp+50202&idLj=Wy27fC",
-      "description": "Warren County Tourism Department \u2014 Paid Media Services - Issuing organization: Warren County Tourism Department, New York, United States. - What is being sought: A strategic media-buying partner to attract leisure travelers to the Lake George area. The scope excludes meeting planners, convention organizers, and group-sales audiences. - Deadline: December 10, 2026. - Estimated value: Not stated in the available listing. - Source:",
-      "first_seen": "2026-11-13"
-    },
-    {
-      "id": "682ca88d85412f6c",
-      "type": "perplexity",
-      "title": "Pizza Hut",
-      "issuer": "** Pizza Hut, United States",
-      "posted": "",
-      "deadline": "",
-      "url": "https://adage.com/agencies/accounts-in-review/aa-pizza-hut-media-review/",
-      "source_domain": "https://adage.com/agencies/accounts-in-review/aa-pizza-hut-media-review/",
-      "description": "Pizza Hut - Brand: Pizza Hut - Issuer: Pizza Hut, United States - Review: US media agency review - Timeline: The available article says Pizza Hut was preparing to begin a review, but it does not provide an open deadline or confirm that the process remained accepting submissions. - Estimated budget: Not disclosed - Status: Not included as an active opportunity because an open deadline is not verifiable - Source URL: https://adage.com/agencies/acco",
-      "first_seen": "2026-11-13"
     }
   ]
 }
