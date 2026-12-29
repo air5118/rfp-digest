@@ -2,18 +2,6 @@
   "generated": "2026-12-29",
   "rfps": [
     {
-      "id": "5c99a7db945da5e3",
-      "type": "perplexity",
-      "title": "Vermont Lottery \u2014 Marketing Services",
-      "issuer": "** State of Vermont",
-      "posted": "",
-      "deadline": "",
-      "url": "https://www.govcb.com/government-bids/MARKETING-SERVICES-FOR-THE-VERMONT-AND-23587612.htm",
-      "source_domain": "https://www.govcb.com/government-bids/MARKETING-SERVICES-FOR-THE-VERMONT-AND-23587612.htm",
-      "description": "Vermont Lottery \u2014 Marketing Services - Organization: State of Vermont - RFP title: Marketing Services for the Vermont Lottery - Deadline: May 8, 2026, at 4:30 p.m. ET \u2014 closed - Estimated value: Not stated in the available listing - Apply or learn more: [Vermont bid listing](https://www.govcb.com/government-bids/MARKETING-SERVICES-FOR-THE-VERMONT-AND-23587612.htm)",
-      "first_seen": "2026-12-29"
-    },
-    {
       "id": "c9f35188dd8b3336",
       "type": "brand_lead",
       "title": "Reese\u2019s 2026 Year in Review: Following Fans Into New Corners of Culture",
@@ -38,18 +26,6 @@
       "first_seen": "2026-12-29"
     },
     {
-      "id": "0526de8de7f3bdd6",
-      "type": "perplexity",
-      "title": "New York State apples and hard cider marketing",
-      "issuer": "** New York State Department of Agriculture and Markets, on",
-      "posted": "",
-      "deadline": "",
-      "url": "https://agriculture.ny.gov/system/files/documents/2026/12/requestforproposals_rfp0427_marketingpromotionnewyorkstateapplesandhardciderfortheapplemarketingorder.pdf",
-      "source_domain": "https://agriculture.ny.gov/system/files/documents/2026/12/requestforproposals_rfp0427_marketingpromotionnewyorkstateapplesandhardciderfortheapplemarketingorder.pdf",
-      "description": "New York State apples and hard cider marketing - Issuing organization: New York State Department of Agriculture and Markets, on behalf of the Apple Marketing Order Advisory Board. - Seeking: Consumer advertising, retail promotions, and marketing for New York State apples and hard cider. - Deadline: January 15, 2027, at 3:00 p.m. ET. The RFP was issued in 2026, but the submission deadline falls in 2027. - Estimated value: Up to $1.9 million, accor",
-      "first_seen": "2026-12-29"
-    },
-    {
       "id": "9ce01c35b9727c68",
       "type": "perplexity",
       "title": "New York State Department of Agriculture and Markets \u2014 Apple and Hard Cider Marketing",
@@ -59,6 +35,30 @@
       "url": "https://agriculture.ny.gov/system/files/documents/2026/12/addendum1_rfp0427_marketingpromotionnewyorkstateapplesandhardciderfortheapplemarketingorder.pdf",
       "source_domain": "https://agriculture.ny.gov/system/files/documents/2026/12/addendum1_rfp0427_marketingpromotionnewyorkstateapplesandhardciderfortheapplemarketingorder.pdf",
       "description": "New York State Department of Agriculture and Markets \u2014 Apple and Hard Cider Marketing - What it seeks: Marketing and promotion of New York State apples and hard cider for the Apple Marketing Order. - Deadline: January 15, 2027, by 3:00 p.m. EST, per the amended timeline. - Estimated value: Not stated in the available notice. - Posting: [RFP amendment](https://agriculture.ny.gov/system/files/documents/2026/12/addendum1_rfp0427_marketingpromotionne",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "id": "0526de8de7f3bdd6",
+      "type": "perplexity",
+      "title": "New York State Apple and Hard Cider Marketing",
+      "issuer": "** New York State Department of Agriculture and Markets, on",
+      "posted": "",
+      "deadline": "",
+      "url": "https://agriculture.ny.gov/system/files/documents/2026/12/requestforproposals_rfp0427_marketingpromotionnewyorkstateapplesandhardciderfortheapplemarketingorder.pdf",
+      "source_domain": "https://agriculture.ny.gov/system/files/documents/2026/12/requestforproposals_rfp0427_marketingpromotionnewyorkstateapplesandhardciderfortheapplemarketingorder.pdf",
+      "description": "New York State Apple and Hard Cider Marketing - Issuer: New York State Department of Agriculture and Markets, on behalf of the Apple Marketing Order Advisory Board. - Seeking: Consumer advertising, retail promotions, and marketing for New York State apples and hard cider. - Deadline: January 15, 2027, at 3:00 p.m. ET. - Estimated value: Up to $1.9 million in total funding. - Source: [Direct RFP PDF](https://agriculture.ny.gov/system/files/documen",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "id": "5c99a7db945da5e3",
+      "type": "perplexity",
+      "title": "Marketing Services for the Vermont Lottery",
+      "issuer": "** Vermont Department of Liquor and Lottery",
+      "posted": "",
+      "deadline": "",
+      "url": "https://www.govcb.com/government-bids/MARKETING-SERVICES-FOR-THE-VERMONT-AND-23587612.htm",
+      "source_domain": "https://www.govcb.com/government-bids/MARKETING-SERVICES-FOR-THE-VERMONT-AND-23587612.htm",
+      "description": "Marketing Services for the Vermont Lottery - Organization: Vermont Department of Liquor and Lottery - RFP title: Marketing Services for the Vermont Lottery - Deadline: May 8, 2026 - Estimated value: Not reported - Status: Closed - Apply or learn more: [Bid listing](https://www.govcb.com/government-bids/MARKETING-SERVICES-FOR-THE-VERMONT-AND-23587612.htm)",
       "first_seen": "2026-12-29"
     },
     {
@@ -749,12 +749,12 @@
       "id": "f8bf8ff0a9b7dfaa",
       "type": "perplexity",
       "title": "FanDuel",
-      "issuer": "** FanDuel, a U",
+      "issuer": "** FanDuel, a US-facing sportsbook and gaming brand",
       "posted": "",
       "deadline": "",
       "url": "https://adage.com/agencies/accounts-in-review/aa-fanduel-creative-masterbrand-sportsbook-predictions/",
       "source_domain": "https://adage.com/agencies/accounts-in-review/aa-fanduel-creative-masterbrand-sportsbook-predictions/",
-      "description": "FanDuel - Issuing organization: FanDuel, a U.S.-based gaming and sportsbook brand. - What it is reviewing: Creative agency for its brand, sportsbook, and predictions businesses. - Timeline: The review was reported as launched on December 18, 2026; no proposal deadline or decision date was reported. - Estimated budget: Not reported. No qualifying open opportunities with currently available details were identified in CPG, food and beverage, retail,",
+      "description": "FanDuel - Issuing organization: FanDuel, a US-facing sportsbook and gaming brand. - What it is reviewing: Creative agency support for the FanDuel brand, sportsbook, and predictions business. - Timeline: The review was reported on December 18, 2026; no decision date or pitch deadline is given. - Estimated budget: Not reported. - Source URL: Ad Age \u2014 https://adage.com/agencies/accounts-in-review/aa-fanduel-creative-masterbrand-sportsbook-prediction",
       "first_seen": "2026-12-18"
     },
     {
@@ -1312,13 +1312,13 @@
     {
       "id": "83ed167a4b76aa14",
       "type": "perplexity",
-      "title": "Osage Casino full-service advertising agency",
-      "issuer": "- **Issuing organization:** Osage Nation Gaming Enterprise",
+      "title": "Osage Casino \u2014 Full-Service Advertising Agency",
+      "issuer": "- **Issuer:** Osage Nation Gaming Enterprise, operating Osag",
       "posted": "",
       "deadline": "",
       "url": "https://osagecasino.com/wp-content/uploads/2026/05/RFP-FULL-SERVICE-ADVERTISING-AGENCY.pdf",
       "source_domain": "https://osagecasino.com/wp-content/uploads/2026/05/RFP-FULL-SERVICE-ADVERTISING-AGENCY.pdf",
-      "description": "Osage Casino full-service advertising agency - Issuing organization: Osage Nation Gaming Enterprise. - Seeking: A full-service advertising agency for a multi-year effort supporting its gaming, hospitality, and entertainment business. - Deadline: June 15, 2026. This is a 2026 opportunity, but the listed deadline has passed, so it is not included as an active opportunity. - Source: [Osage Casino RFP](https://osagecasino.com/wp-content/uploads/2026/",
+      "description": "Osage Casino \u2014 Full-Service Advertising Agency - Issuer: Osage Nation Gaming Enterprise, operating Osage Casinos, Oklahoma. - Seeking: A full-service advertising and marketing agency for a multi-year effort covering regional competitiveness, market share, guest experience, brand equity, and gaming, hospitality, and entertainment marketing. - Deadline: June 15, 2026. The opportunity is not confirmed as currently open; the listed deadline has passe",
       "first_seen": "2026-12-10"
     },
     {
